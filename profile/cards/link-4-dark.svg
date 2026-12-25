@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 88" width="305" height="88" role="img" aria-label="Email">
+  <title>Email</title>
+  <style>
+    @font-face{font-family:'JBMono';font-weight:400;font-style:normal;font-display:block;src:url('data:font/woff2;base64,d09GMgABAAAAAAWEABAAAAAACwAAAAUrAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AfBEICoksh0ALKgABNgIkA1AEIAWEPgcgDAcb0AgjEXZzchqL7C8PuCEDaWh3iIv2GmBAsaJd1e/WSg2v/oHpEVek1aV9TDhO/sZ+GPxDa+b7M7t7yUzogECVFKIiIJfYTQlVXYWqLEsGVdbEQ3nWHOQUXjKsOPWUqbNKecSP+gn+kk9+zwHQ/wD+8ke3fa+P6SEVceh4voQqloAE5ZrNhAPEP+5V/S9bp+95ngvlYrj/oMyJCa3dPYGKBZy8N3VjOYAVKWELYF3mRhsZA+1P+xABKQDAECAsIiRElJBAOLIIAY4GGtD4idNnMZAA4L8ABDiGMJbeE9djm5bv2sJwQLNmTGtxH8xkwEHatHXlJgYCIhAAkChHGHSGYmDm6UhmionhPADTjtcSajQaYCCJby1+oaljAVylhf32z7+G/aOBFnTufwqmy7wAWggRIoEBKrBAB2bv2nW7BKzftXyTsoguqoiwCKMcAAIsYBToCMBcBGCaV2oJQNcBMIBV7BdlBqz76SpyWCJaGMQQJsDCwZOnxJz/YoiZpotU3NN8Xs5KBY4LHEmA6N3/lQWgAoAeoBy0EaAbQI3TDsJgFhNRHHUWKzgdlGr0zZlql+2pKstUlRP9+lTKh2lSIOZrZsdDhem9CsXFrcE9feqLHePkqvNtTnFKLk7k78+WL0ZpruvON7cc5cQsXpeXD2JuAY8UhnZ0g/xjH3rwPQU1AdvrNWRf65Q2nnQ8nqhCYXnvPUvzvqZQmXcQhFaRY/GWY0umyiQX73JJ+FlwnnkMus1Hc1BGmcXFKZ6Od4966cNwJo88y9tRbxbHizN/Ups9d4mff1ZXnrb1C/06r7kPJzTpnu6Fsv/arFlp0kpprV/FEHmzMQ4qRF/05C9WKvFyNzR9lDvkfUwQ/OaN+8yWuNd9sLH2blM1JafRQG3B6Y10s665Pm7Et7agpkFLOoga6/7yalXFZ2B4TJmUa3vFRw9vs2kYN9sTLobZbjdj07QNH8X5W4zI7RCLmwgNzuGEpqkZZ0iOxBkQfIlOc2PElEWrcbJJXx5lWnGyoYnUkGHghreWHoR9H1+AYFaVTiLTVH69AMcQQg92DAJaaqNHP6vop6yoZvA9SlmFRFnXZCF3OncJ70yd8lm4W79L9Hnq1NN0PRCUIvnebwyYXVXRkeq6MLWergsRH12TCVEbqLrwIMrWSlHkejLOtbbQBMUPBrzUx42bSvrNyOxNdYUEaBKFq1uaD/pJGZ3VpGF2wB070I7X8DVDtG2GQCmSy7JhFMYJdWMTqcbLv5MtZMGJ7U8e9UksckavEsRV+ywnO/wFKPj2y8racFk7rWkh9ToC9aKaoolaho7W1IYonJpjtJy6YIFgO+Mq7HBMfk3+40G7gWqBY9p0KBDA6dMc0PTuIgIiyrP8xBBgNsD022T2HAFmWPDuz67i0uzwrwlrPwK8fHBeoMe/uPfpJ6aC8+xrIMIAIPjz0CF0gvHmNeiF763oehH1JiKgwAdBczdMX0xj4KExiDLQg70KgHd/28aOkuAC0V5PsxjAE2NRkAQu8qMSiwZeiQ0Z7ogtwzkmDhhgjTikjumiiD7a1AQpqhYFKqLKDlFdP+dwywDku9keQ5Ht4uLeJJfOFI3JIp1nuZ6Che/hy2EyXepi855kvsBNfRdWU1FTXQ0PY5oFbDJgZ7Ua6dbdpzZmv+NEhs/Oyd8RP6u/Kspirg4k53Dmg+x5viMZhx5ElYoZPr/IL1d5UTFbaKmsTHOT7aVYRfzdV6rcYbWV9y0o+vj2/U/WANCr9bz+rzgerAI=') format('woff2');}@font-face{font-family:'JBMono';font-weight:700;font-style:normal;font-display:block;src:url('data:font/woff2;base64,d09GMgABAAAAAAV8ABAAAAAACtAAAAUiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAfBEICokohzELKgABNgIkA1AEIAWEJgcgDAcblwjILgpMN8e1RryIOOqIB8l0o+b1PuX8eHj+/3xb+wTNuycpgNsOAORzkhHR+lcYyH/Fz+tcLxQzidYF14TyoaloypnLrLqKyH7DyOU/LEC15Od/YZnR77fqX/Co000b04kMiZRF5dVPghNrIlYv1GvW3ZOGKtpJ5Rb1Cg9gBr79hAJNQFIVKkJNTeilIRT6CIHCSIWwnXdt74dYVVgNBAob04tYuLz0bE7wQjLi4APbSiHewgzfcXGcfZ7dDbEIhGqBhrQuCe2aajo8TTWVOulwYK/D41hkbA8SPULLcOyeOwJ41FhLKisW3uE+GmscC9gjX35IKtMnGCtKCA0JAxE18VWXneYQMJxxMefG+ggDRaoIKfregXSRqKeppMNB+oOJlgoGQhN2/cfTgcFSidSNRaKZcHg+QWFLVmNKMMfNEHZc/Y8fvrvnjOOR40cdcbCAilevpg8YCDAFGADiLBAfYKjXk5AkcCAJUNskjieao/KY3kOKPlMGpycPHoBNRzSbudbSdPwhneXR/jDnaM8vOnOHFh821+0uk4oo1rp+6aHdDyOKzlTXzzskpugZEYexWAEvRHtVfc18aK4OyJHdJfzCxUVnIdcvyrXs4Lx5+5xkZfTUlCNXimilrNVZvjwa7z56Ws6gdJ7SXsLIhnloGdpDPT/9WeyHjHFk7ISD/G/x8+oylPWlhxbz9kyiiEKrc3suh+qlSNfn7IR+LidwobukfNDSQw6bTDjivmXDHvhwxFEJp+c4bM6He0vFh3d52d87+OAkrWjGaflkCZHTWZ3p0Z6Ru9NcP/XwT972bPVgqDv3g+Ic+Bd3yAkj7T2uIfuW9WqVTXV9nUtj97libAoJM4PhJWymXDViKZtg9EyDYVP5tXJyOxx64/Qn1jxc1mGnjri6076thv7pAOdi03h/6w9cHRFx+jXVfR6WzdDgVoqlrDguoVlaAh2fXPNmOn18obGzzdTDusb4FeMk09JsoYeh/cJHOz1zwZhrz19o9abdDU3dzM1XL1intri8+OIF6HK2NQtbd7O6Rtyi6i5/rK7ZQCnadOfOfXjEypzsHSNPHvnwyBU5OR62tn3Kpfzh2zQ0dj2VlrL6zTumXkLMFtTi67ZQKOsmB9fYvAkiiTCzeeN5mCzn+ZKukejtdI4gD1e7bgzD44SNGQbHfsNDHakHLrjrgWsfWHLBkr4bUwcv0NBzxmUCGlwxwEjxFiszsGIQLRHgwht7L5rb64ZThs6nbL+xUX6KS6dy1zc+tt8Vf7/7S2c9tRhn7m26AkxbzrgkVhOiJBM6g3Flm/XQnRsGYONtu7w1dN+Na18rn19Y8aS12uWNcWU3StlVKkWDVw7o3xwZBXuDtG6lf/EYDGnT6oQX2m8d12fr/xuiyk/w6Zunj6KDviz8p/J/STqq8otVJJBJNi2bDl/gLfRbBSasD0yHG00wDCms6DBvRwFodMCMSTSgDdVQQNcG+MSarW+PhjfV73pYRULWURHVHkz1VaMMIz1TJg1TlRWb2qisKrHKmuHMirqJyo2CpsHKuoapyj6ais/ZVzwO5OPB8bIRcNx4dkMQ3hwHQStEoBfE4XmFdPDx8mmi5+M2YxASFMJPNqsUqRmJQOzMlEpO6XDo1iu00lPcGKLjP3+ogY/fEsG/+F+WwBNSqn8ANIEXkm5B2eKE2PcSnXDR4uATBCVqzzxV4Bci16LFHN5i88KmNbPz8Wi5Yb4tf6zVEQntWx0SCN3fjdVfvQkA') format('woff2');}
+    * { box-sizing: border-box; }
+    text { font-family: 'JBMono', monospace; }
+    .card-bg { fill: #140A0B; stroke: #2E1A1C; stroke-width: 1.5; }
+    
+    .lbtn {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: linkPop 10s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes linkPop {
+      0%, 2% { opacity: 0; transform: scale(0.92); }
+      10%, 86% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.95); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect class="card-bg" x="1" y="1" width="303" height="86" rx="18"/>
+  
+    <g class="lbtn" style="animation-delay:0.30s">
+      <rect x="20" y="20" width="48" height="48" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <svg x="32" y="32" width="24" height="24" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#E1141A"/></svg>
+      <text x="84" y="42" font-size="17" font-weight="700" fill="#FBF3EC">Email</text>
+      <text x="84" y="63" font-size="12.5" fill="#A98F8B">guhanthirumoorthy24</text>
+    </g>
+  
+</svg>

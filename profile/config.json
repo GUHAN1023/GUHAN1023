@@ -1,0 +1,127 @@
+{
+  "username": "GUHAN1023",
+  "headerName": "GUHAN",
+  "role": "AI & ML student building computer vision, UI/UX & civic-tech apps",
+  "location": "Muthur, Erode, India",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 0.19,
+    "top": 0.08,
+    "size": 0.68
+  },
+  "about": [
+    {
+      "message": "feat: building AI & vision projects with Team AI Architects",
+      "date": "today",
+      "ref": "HEAD -> main"
+    },
+    {
+      "message": "learn: exploring PyTorch, TensorFlow, OpenCV & YOLO models",
+      "date": "this week"
+    },
+    {
+      "message": "ship: qualified for TCS CodeVita S12 Round 2 & SIH 2025/26",
+      "date": "last month"
+    },
+    {
+      "message": "init: started B.E. CSE (AI & ML) at VSB Engineering College",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "C", "icon": "c" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Figma", "icon": "figma" }
+  ],
+  "projects": [
+    {
+      "name": "ME.Bean",
+      "url": "https://github.com/GUHAN1023",
+      "description": "AI-based Indian Sign Language translation using computer vision and deep learning.",
+      "language": "Python",
+      "languageColor": "#3776AB",
+      "tags": ["ai-ml", "opencv", "dl"]
+    },
+    {
+      "name": "NEXUS",
+      "url": "https://github.com/GUHAN1023",
+      "description": "AI-powered real-time traffic monitoring and city traffic control application.",
+      "language": "Python",
+      "languageColor": "#3776AB",
+      "tags": ["vision", "yolo", "civic-tech"]
+    },
+    {
+      "name": "SKYGUARD",
+      "url": "https://github.com/GUHAN1023",
+      "description": "Automated weather station sensor monitoring with autoencoder fault detection.",
+      "language": "Python",
+      "languageColor": "#3776AB",
+      "tags": ["autoencoder", "iot", "ml"]
+    },
+    {
+      "name": "VALHALA",
+      "url": "https://github.com/GUHAN1023",
+      "description": "Personal expense tracker built to organize and monitor daily spending.",
+      "language": "JavaScript",
+      "languageColor": "#F7DF1E",
+      "tags": ["web", "ui-ux", "tracker"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "guhanportfolio1.netlify",
+      "url": "https://guhanportfolio1.netlify.app/#home",
+      "icon": "netlify"
+    },
+    {
+      "label": "GitHub",
+      "handle": "GUHAN1023",
+      "url": "https://github.com/GUHAN1023",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/guhanthirumoorthy",
+      "url": "https://www.linkedin.com/in/guhanthirumoorthy24092007",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "guhanthirumoorthy24",
+      "url": "mailto:guhanthirumoorthy24@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "faceShades": ["#F9EAE4", "#F7CEC7", "#F2A199", "#EA645C", "#E1141A", "#B20E14", "#6E070B"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "faceShades": ["#24100F", "#470B0F", "#720F15", "#A8131A", "#E1141A", "#F24A4F", "#FFA39E"]
+    }
+  }
+}

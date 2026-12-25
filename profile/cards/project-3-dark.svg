@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 186" width="630" height="186" role="img" aria-label="SKYGUARD">
+  <title>SKYGUARD</title>
+  <style>
+    @font-face{font-family:'JBMono';font-weight:400;font-style:normal;font-display:block;src:url('data:font/woff2;base64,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') format('woff2');}@font-face{font-family:'JBMono';font-weight:700;font-style:normal;font-display:block;src:url('data:font/woff2;base64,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') format('woff2');}
+    * { box-sizing: border-box; }
+    text { font-family: 'JBMono', monospace; }
+    .card-bg { fill: #140A0B; stroke: #2E1A1C; stroke-width: 1.5; }
+    
+    .proj {
+      animation: projReveal 11s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes projReveal {
+      0%, 2% { opacity: 0; transform: translateY(8px); }
+      10%, 86% { opacity: 1; transform: translateY(0); }
+      94%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    .ptag {
+      animation: projReveal 11s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect class="card-bg" x="1" y="1" width="628" height="184" rx="18"/>
+  
+    <g class="proj" style="animation-delay:0.24s">
+      <g transform="translate(30, 44)">
+        <rect x="0" y="-13" width="12" height="12" rx="3" fill="#E1141A"/>
+        <text x="22" y="-1" font-size="20" font-weight="700" fill="#FBF3EC">SKYGUARD</text>
+        <text x="570" y="-1" text-anchor="end" font-size="18" fill="#A98F8B">↗</text>
+      </g>
+      <text x="30" y="84" font-size="14" fill="#A98F8B">Automated weather station sensor monitoring with</text>
+      <text x="30" y="106" font-size="14" fill="#A98F8B">autoencoder…</text>
+      <g transform="translate(30, 140)">
+        <rect x="0" y="5" width="12" height="12" rx="3.5" fill="#3776AB"/>
+        <text x="20" y="16" font-size="13" font-weight="700" fill="#FBF3EC">Python</text>
+        <g transform="translate(150, -1)">
+      <g class="ptag" transform="translate(0, 0)" style="animation-delay:0.20s">
+        <rect width="121" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="60.5" y="16" text-anchor="middle" font-size="11.5" fill="#A98F8B">autoencoder</text>
+      </g>
+    
+      <g class="ptag" transform="translate(129, 0)" style="animation-delay:0.28s">
+        <rect width="54" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="27" y="16" text-anchor="middle" font-size="11.5" fill="#A98F8B">iot</text>
+      </g>
+    
+      <g class="ptag" transform="translate(191, 0)" style="animation-delay:0.36s">
+        <rect width="54" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="27" y="16" text-anchor="middle" font-size="11.5" fill="#A98F8B">ml</text>
+      </g>
+    </g>
+      </g>
+    </g>
+  
+</svg>
